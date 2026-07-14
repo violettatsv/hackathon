@@ -1,0 +1,6 @@
+{
+  "created_at": "2026-07-10 15:12:46",
+  "config_repr": "{'center': {'clf': 400, 'fallback': {0: 540, 1: 840}, 'cells': {('direct_income', 0): 950, ('direct_income', 1): 1100, ('employment_rich', 0): 45}}, 'tail150': {'clf': 185, 'reg': 245}, 'tail200': {'clf': 137, 'reg': 220}, 'catboost_log': {'iterations': 1000, 'depth': 9, 'learning_rate': 0.05}, 'source': {'salary6_12': 750, 'payout': 1000, 'ils_salary': 645}, 'low50': {'clf': 400, 'reg': 950}}",
+  "fit_seconds": 375.0,
+  "note": "Predictions were successfully created; the original run failed only while JSON-serializing tuple keys after all CSV files had been saved."
+}
